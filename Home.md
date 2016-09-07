@@ -142,3 +142,20 @@ A freesurfer entry could look like:
         }
       }
 ```
+
+Once this is edited, in python run:
+
+```
+python imports/python_generate/generate_mindcontrol.py
+```
+
+This script writes 3 files:
+
+```
+mindcontrol/api/module_tables.js
+mindcontrol/ui/module_templates.js
+mindcontrol/ui/module_templates.html
+
+```
+
+Anytime you edit this .json, you should rerun this python command.
