@@ -96,8 +96,6 @@ coll.update_one({"subject_id": 'sub17017', "entry_type": "demographic"}, {"$set"
 ```
 
 
-```
-
 ## Setting up the UI
 
 To set up the different "modules", you must edit the `mindcontrol/imports/python_generate/generator.json`:
