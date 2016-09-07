@@ -86,7 +86,7 @@ For more info on using pymongo, see the documentation: https://api.mongodb.com/p
 You can insert a document by doing:
 
 ```
-coll.insert({"subject_id":"fake_session", "msid":"fake_subject", "entry_type": "demographic",  'metrics': {'DCM_StudyDate': 20160907}, 'Study Tag': 'NHW2016', "DCM_InstitutionName": "WashU"})
+coll.insert_one({"subject_id":"fake_session", "msid":"fake_subject", "entry_type": "demographic",  'metrics': {'DCM_StudyDate': 20160907}, 'Study Tag': 'NHW2016', "DCM_InstitutionName": "WashU"})
 ```
 
 You can update a document:
