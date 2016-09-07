@@ -2,6 +2,27 @@ Welcome to the mindcontrol wiki!
 
 ## Introduction
 
+### What is mindcontrol? 
+
+Mindcontrol is a web application that can be configured to be a:
+
+* quality checking tool
+* pipeline output/status tracker
+* brain editing tool
+* data visualization tool
+
+### Core functionality
+
+The features include:
+
+* brain-voxel editor
+* interactive histogram brushing based off metrics associated w/ an image
+* brain volume viewer (and eventually brain surface viewer)
+
+The user is expected to:
+* fill the database with appropriate entries
+* configure the UI 
+
 ## Database Schema
 
 A database entry (document) should look something like:
