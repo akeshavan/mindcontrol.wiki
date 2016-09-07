@@ -22,6 +22,7 @@ The features include:
 The user is expected to:
 * fill the database with appropriate entries
 * configure the UI 
+* apply brain-voxel edits to the actual nifti
 
 ## Database Schema
 
